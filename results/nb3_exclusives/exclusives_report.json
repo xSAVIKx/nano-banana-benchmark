@@ -1,0 +1,67 @@
+{
+  "model": "gemini-nano-banana-3",
+  "tests": {
+    "8k": {
+      "status": "ok",
+      "latency_s": 43.49,
+      "width": 10880,
+      "height": 6120,
+      "megapixels": 66.59,
+      "file_mb": 43.13,
+      "tokens": {
+        "input_tokens": 85,
+        "output_tokens": 11340,
+        "image_output_tokens": 11340,
+        "text_output_tokens": null,
+        "thoughts_tokens": 1456
+      },
+      "est_cost_usd": 0.3402
+    },
+    "rgba_transparency": {
+      "status": "ok",
+      "latency_s": 12.04,
+      "method": "generate_content (interactions note: Error code: 400 - {'error': {'message': \"The field 'response_modalities' is only available in v1beta. Change your versio)",
+      "mode": "RGBA",
+      "width": 1024,
+      "height": 1024,
+      "has_alpha": true,
+      "pct_transparent_pixels": 56.1
+    },
+    "layer_decomposition": {
+      "status": "ok",
+      "latency_s": 27.64,
+      "num_layers": 3,
+      "layers": [
+        {
+          "layer": 1,
+          "mode": "RGB",
+          "width": 1344,
+          "height": 756,
+          "pct_transparent": 0.0
+        },
+        {
+          "layer": 2,
+          "mode": "RGBA",
+          "width": 1344,
+          "height": 756,
+          "pct_transparent": 86.8
+        },
+        {
+          "layer": 3,
+          "mode": "RGBA",
+          "width": 1344,
+          "height": 756,
+          "pct_transparent": 94.5
+        }
+      ],
+      "text": ""
+    },
+    "svg_output": {
+      "status": "ok",
+      "latency_s": 24.73,
+      "has_svg": true,
+      "svg_chars": 7812,
+      "raster_parts": 0
+    }
+  }
+}

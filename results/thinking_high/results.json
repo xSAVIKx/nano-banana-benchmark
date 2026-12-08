@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-12-06T21:41:09.294395+00:00",
+  "thinking_level": "high",
+  "models": [
+    {
+      "key": "nb2_1",
+      "name": "Nano Banana 2.1",
+      "model_id": "gemini-nano-banana-2.1",
+      "fallback_model_id": null,
+      "release_date": "2026-10-06",
+      "status": "Active (Newest)",
+      "tier": "Flagship Efficiency Flash",
+      "supported_sizes": [
+        "1K",
+        "2K",
+        "4K"
+      ],
+      "max_refs": 14,
+      "supports_thinking_level": true,
+      "supports_search_grounding": true,
+      "pricing": {
+        "input_per_1m": 1.5,
+        "text_output_per_1m": 3.0,
+        "image_output_per_1m": 30.0,
+        "est_per_image": {
+          "1K": 0.0336,
+          "2K": 0.0504,
+          "4K": 0.113
+        }
+      }
+    }
+  ],
+  "prompts": [
+    {
+      "id": "photo_street_market",
+      "category": "Photorealism & Prompt Adherence",
+      "title": "Rainy Tokyo Ramen Alley",
+      "aspect_ratio": "16:9",
+      "target_size": "1K",
+      "type": "text_to_image",
+      "prompt": "Candid 35mm street photograph of a narrow Tokyo alley on a rainy night. Exactly three glowing red paper lanterns hang above a tiny wooden ramen shop entrance with a navy noren curtain. In the foreground on a wet wooden counter sits a steaming ceramic bowl of tonkotsu ramen with a halved soft-boiled egg and chopsticks resting horizontally on top. Wet cobblestones reflect neon cyan and amber signage. Shot on 35mm lens at f/1.8, natural film grain, realistic rain streaks, no watermarks."
+    },
+    {
+      "id": "photo_macro_watch",
+      "category": "Photorealism & Prompt Adherence",
+      "title": "Macro Studio Product Shot",
+      "aspect_ratio": "1:1",
+      "target_size": "1K",
+      "type": "text_to_image",
+      "prompt": "Ultra-sharp commercial macro studio photograph of a luxury brushed-titanium mechanical field watch resting on wet dark volcanic basalt stone. Fine water droplets sit on the anti-reflective sapphire crystal showing a matte forest-green dial with luminous baton markers and hands set precisely to 10:10. Dramatic rim lighting from the upper left, realistic micro-scratches on the metal bezel, crisp caustic reflections, shallow depth of field."
+    },
+    {
+      "id": "text_coffee_menu",
+      "category": "Text Rendering & Infographics",
+      "title": "Chalkboard Coffee Menu",
+      "aspect_ratio": "3:4",
+      "target_size": "1K",
+      "type": "text_to_image",
+      "prompt": "Front-facing photograph of a wooden-framed matte black chalkboard menu hanging inside a sunlit artisan cafe. Clean hand-lettered white chalk typography reads exactly:\nROASTERY & CO.\n---\nESPRESSO ........ $3.50\nCORTADO ......... $4.25\nFLAT WHITE ...... $4.75\nMATCHA LATTE .... $5.50\nCOLD BREW ....... $4.50\n---\nOPEN DAILY 7AM - 6PM\nInclude small hand-drawn chalk coffee bean doodles in the bottom corners. Natural window light, authentic chalk dust texture, zero spelling errors."
+    },
+    {
+      "id": "infographic_solar",
+      "category": "Text Rendering & Infographics",
+      "title": "4-Step Solar Energy Infographic",
+      "aspect_ratio": "16:9",
+      "target_size": "2K",
+      "type": "text_to_image",
+      "prompt": "Clean modern editorial infographic on a warm off-white background titled 'HOW SOLAR PANELS POWER YOUR HOME'. Show 4 clearly numbered horizontal stages connected by sleek teal arrows:\n1. SUNLIGHT HITS PANELS - Photovoltaic cells absorb photons.\n2. DC ELECTRICITY - Silicon layers release direct current.\n3. INVERTER CONVERSION - Inverter transforms DC into household AC.\n4. HOME & GRID - Powers appliances and sends surplus to the grid.\nFlat geometric vector illustration style, crisp sans-serif typography, balanced whitespace, accurate labels with no garbled text."
+    }
+  ],
+  "runs": [
+    {
+      "prompt_id": "photo_street_market",
+      "model_key": "nb2_1",
+      "model_id_used": "gemini-nano-banana-2.1",
+      "status": "ok",
+      "reason": null,
+      "effective_size": "1K",
+      "requested_size": "1K",
+      "aspect_ratio": "16:9",
+      "image_rel_path": "images/photo_street_market/nb2_1.png",
+      "latency_s": 17.893,
+      "width": 1376,
+      "height": 768,
+      "input_tokens": 108,
+      "output_tokens": 1572,
+      "est_cost_usd": 0.047322,
+      "model_text": "Here is the candid 35mm street photograph of a narrow Tokyo alley on a rainy night, featuring exactly three glowing red paper lanterns, a tiny wooden ramen shop with a navy noren curtain, and a steaming bowl of tonkotsu ramen on a wet counter in the foreground."
+    },
+    {
+      "prompt_id": "photo_macro_watch",
+      "model_key": "nb2_1",
+      "model_id_used": "gemini-nano-banana-2.1",
+      "status": "ok",
+      "reason": null,
+      "effective_size": "1K",
+      "requested_size": "1K",
+      "aspect_ratio": "1:1",
+      "image_rel_path": "images/photo_macro_watch/nb2_1.png",
+      "latency_s": 16.25,
+      "width": 1024,
+      "height": 1024,
+      "input_tokens": 88,
+      "output_tokens": 1528,
+      "est_cost_usd": 0.045972,
+      "model_text": ""
+    },
+    {
+      "prompt_id": "text_coffee_menu",
+      "model_key": "nb2_1",
+      "model_id_used": "gemini-nano-banana-2.1",
+      "status": "ok",
+      "reason": null,
+      "effective_size": "1K",
+      "requested_size": "1K",
+      "aspect_ratio": "3:4",
+      "image_rel_path": "images/text_coffee_menu/nb2_1.png",
+      "latency_s": 15.091,
+      "width": 896,
+      "height": 1200,
+      "input_tokens": 134,
+      "output_tokens": 1549,
+      "est_cost_usd": 0.046671,
+      "model_text": ""
+    },
+    {
+      "prompt_id": "infographic_solar",
+      "model_key": "nb2_1",
+      "model_id_used": "gemini-nano-banana-2.1",
+      "status": "ok",
+      "reason": null,
+      "effective_size": "2K",
+      "requested_size": "2K",
+      "aspect_ratio": "16:9",
+      "image_rel_path": "images/infographic_solar/nb2_1.png",
+      "latency_s": 25.79,
+      "width": 2752,
+      "height": 1536,
+      "input_tokens": 122,
+      "output_tokens": 2162,
+      "est_cost_usd": 0.065043,
+      "model_text": "Here is a clean, modern editorial infographic demonstrating how solar panels power a home:"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "models": [
+    {
+      "key": "nb1_original",
+      "name": "Nano Banana (Original)",
+      "model_id": "gemini-2.5-flash-image",
+      "fallback_model_id": null,
+      "release_date": "2025-08-26",
+      "status": "Deprecated (sunset 2027-03-15)",
+      "tier": "Flash (Legacy)",
+      "supported_sizes": [
+        "1K"
+      ],
+      "max_refs": 3,
+      "supports_thinking_level": false,
+      "supports_search_grounding": false,
+      "pricing": {
+        "input_per_1m": 0.3,
+        "text_output_per_1m": 2.5,
+        "image_output_per_1m": 30.0,
+        "est_per_image": {
+          "1K": 0.039
+        }
+      }
+    },
+    {
+      "key": "nb_pro",
+      "name": "Nano Banana Pro",
+      "model_id": "gemini-3-pro-image",
+      "fallback_model_id": "gemini-3-pro-image-preview",
+      "release_date": "2025-11-20",
+      "status": "Active",
+      "tier": "Pro",
+      "supported_sizes": [
+        "1K",
+        "2K",
+        "4K"
+      ],
+      "max_refs": 14,
+      "supports_thinking_level": false,
+      "supports_search_grounding": true,
+      "pricing": {
+        "input_per_1m": 2.0,
+        "text_output_per_1m": 12.0,
+        "image_output_per_1m": 120.0,
+        "est_per_image": {
+          "1K": 0.134,
+          "2K": 0.134,
+          "4K": 0.24
+        }
+      }
+    },
+    {
+      "key": "nb2",
+      "name": "Nano Banana 2",
+      "model_id": "gemini-3.1-flash-image",
+      "fallback_model_id": "gemini-3.1-flash-image-preview",
+      "release_date": "2026-02-26",
+      "status": "Active",
+      "tier": "Flash",
+      "supported_sizes": [
+        "0.5K",
+        "1K",
+        "2K",
+        "4K"
+      ],
+      "max_refs": 14,
+      "supports_thinking_level": false,
+      "supports_search_grounding": true,
+      "pricing": {
+        "input_per_1m": 1.5,
+        "text_output_per_1m": 3.0,
+        "image_output_per_1m": 60.0,
+        "est_per_image": {
+          "0.5K": 0.045,
+          "1K": 0.067,
+          "2K": 0.101,
+          "4K": 0.151
+        }
+      }
+    },
+    {
+      "key": "nb2_lite",
+      "name": "Nano Banana 2 Lite",
+      "model_id": "gemini-3.1-flash-lite-image",
+      "fallback_model_id": null,
+      "release_date": "2026-06-30",
+      "status": "Active",
+      "tier": "Ultra-Fast Flash-Lite",
+      "supported_sizes": [
+        "1K"
+      ],
+      "max_refs": 1,
+      "supports_thinking_level": false,
+      "supports_search_grounding": false,
+      "pricing": {
+        "input_per_1m": 0.25,
+        "text_output_per_1m": 1.5,
+        "image_output_per_1m": 30.0,
+        "est_per_image": {
+          "1K": 0.0336
+        }
+      }
+    },
+    {
+      "key": "nb2_1",
+      "name": "Nano Banana 2.1",
+      "model_id": "gemini-nano-banana-2.1",
+      "fallback_model_id": null,
+      "release_date": "2026-10-06",
+      "status": "Active",
+      "tier": "Flagship Efficiency Flash",
+      "supported_sizes": [
+        "1K",
+        "2K",
+        "4K"
+      ],
+      "max_refs": 14,
+      "supports_thinking_level": true,
+      "supports_search_grounding": true,
+      "pricing": {
+        "input_per_1m": 1.5,
+        "text_output_per_1m": 3.0,
+        "image_output_per_1m": 30.0,
+        "est_per_image": {
+          "1K": 0.0336,
+          "2K": 0.0504,
+          "4K": 0.113
+        }
+      }
+    },
+    {
+      "key": "nb3",
+      "name": "Nano Banana 3",
+      "model_id": "gemini-nano-banana-3",
+      "fallback_model_id": null,
+      "release_date": "2026-12-08",
+      "status": "Active (Newest)",
+      "tier": "Next-Gen Flagship",
+      "placeholder": false,
+      "supported_sizes": [
+        "1K",
+        "2K",
+        "4K",
+        "8K"
+      ],
+      "max_refs": 14,
+      "supports_thinking_level": true,
+      "supports_search_grounding": true,
+      "pricing": {
+        "input_per_1m": 1.5,
+        "text_output_per_1m": 3.0,
+        "image_output_per_1m": 30.0,
+        "est_per_image": {
+          "1K": 0.0336,
+          "2K": 0.0504,
+          "4K": 0.113
+        }
+      }
+    }
+  ],
+  "prompts": [
+    {
+      "id": "photo_street_market",
+      "category": "Photorealism & Prompt Adherence",
+      "title": "Rainy Tokyo Ramen Alley",
+      "aspect_ratio": "16:9",
+      "target_size": "1K",
+      "type": "text_to_image",
+      "prompt": "Candid 35mm street photograph of a narrow Tokyo alley on a rainy night. Exactly three glowing red paper lanterns hang above a tiny wooden ramen shop entrance with a navy noren curtain. In the foreground on a wet wooden counter sits a steaming ceramic bowl of tonkotsu ramen with a halved soft-boiled egg and chopsticks resting horizontally on top. Wet cobblestones reflect neon cyan and amber signage. Shot on 35mm lens at f/1.8, natural film grain, realistic rain streaks, no watermarks."
+    },
+    {
+      "id": "photo_macro_watch",
+      "category": "Photorealism & Prompt Adherence",
+      "title": "Macro Studio Product Shot",
+      "aspect_ratio": "1:1",
+      "target_size": "1K",
+      "type": "text_to_image",
+      "prompt": "Ultra-sharp commercial macro studio photograph of a luxury brushed-titanium mechanical field watch resting on wet dark volcanic basalt stone. Fine water droplets sit on the anti-reflective sapphire crystal showing a matte forest-green dial with luminous baton markers and hands set precisely to 10:10. Dramatic rim lighting from the upper left, realistic micro-scratches on the metal bezel, crisp caustic reflections, shallow depth of field."
+    },
+    {
+      "id": "text_coffee_menu",
+      "category": "Text Rendering & Infographics",
+      "title": "Chalkboard Coffee Menu",
+      "aspect_ratio": "3:4",
+      "target_size": "1K",
+      "type": "text_to_image",
+      "prompt": "Front-facing photograph of a wooden-framed matte black chalkboard menu hanging inside a sunlit artisan cafe. Clean hand-lettered white chalk typography reads exactly:\nROASTERY & CO.\n---\nESPRESSO ........ $3.50\nCORTADO ......... $4.25\nFLAT WHITE ...... $4.75\nMATCHA LATTE .... $5.50\nCOLD BREW ....... $4.50\n---\nOPEN DAILY 7AM - 6PM\nInclude small hand-drawn chalk coffee bean doodles in the bottom corners. Natural window light, authentic chalk dust texture, zero spelling errors."
+    },
+    {
+      "id": "infographic_solar",
+      "category": "Text Rendering & Infographics",
+      "title": "4-Step Solar Energy Infographic",
+      "aspect_ratio": "16:9",
+      "target_size": "2K",
+      "type": "text_to_image",
+      "prompt": "Clean modern editorial infographic on a warm off-white background titled 'HOW SOLAR PANELS POWER YOUR HOME'. Show 4 clearly numbered horizontal stages connected by sleek teal arrows:\n1. SUNLIGHT HITS PANELS - Photovoltaic cells absorb photons.\n2. DC ELECTRICITY - Silicon layers release direct current.\n3. INVERTER CONVERSION - Inverter transforms DC into household AC.\n4. HOME & GRID - Powers appliances and sends surplus to the grid.\nFlat geometric vector illustration style, crisp sans-serif typography, balanced whitespace, accurate labels with no garbled text."
+    },
+    {
+      "id": "char_turn1_base",
+      "category": "Multi-Reference & Editing",
+      "title": "Character Anchor (Turn 1)",
+      "aspect_ratio": "3:4",
+      "target_size": "1K",
+      "type": "text_to_image",
+      "sequence_group": "maya_4turn",
+      "prompt": "Natural light editorial portrait of Maya, a 32-year-old botanist with curly shoulder-length dark brown hair, freckles, and round brass eyeglasses, wearing a weathered olive-green utility jacket over a cream knit sweater. She is holding a terracotta pot with a variegated monstera plant inside a warm glass conservatory filled with lush greenery. Sharp focus on her face, authentic skin texture."
+    },
+    {
+      "id": "char_turn2_edit",
+      "category": "Multi-Reference & Editing",
+      "title": "Conversational Scene Edit (Turn 2)",
+      "aspect_ratio": "3:4",
+      "target_size": "1K",
+      "type": "image_edit",
+      "sequence_group": "maya_4turn",
+      "depends_on": [
+        "char_turn1_base"
+      ],
+      "prompt": "Keep the exact same woman (Maya), her face, curly hair, freckles, round brass eyeglasses, and olive-green utility jacket from the reference image. Change the setting completely to a snowy pine mountain trail at golden hour, and replace the terracotta plant pot with a matte navy insulated stainless-steel thermos held in both hands. Add light snowflakes in the air and cold-weather breath vapor."
+    },
+    {
+      "id": "char_turn3_edit",
+      "category": "Multi-Reference & Editing",
+      "title": "Twilight Campfire + Hat Edit (Turn 3)",
+      "aspect_ratio": "3:4",
+      "target_size": "1K",
+      "type": "image_edit",
+      "sequence_group": "maya_4turn",
+      "depends_on": [
+        "char_turn2_edit"
+      ],
+      "prompt": "Keep the exact same woman (Maya), her face, freckles, round brass eyeglasses, curly dark hair, cream knit sweater, and olive-green utility jacket from the reference image, staying on the snowy pine mountain trail. Shift the time of day to deep blue-hour twilight with warm orange firelight glowing on her face from a small campfire just below frame. Add a chunky burgundy knitted beanie on her head, and replace the navy thermos with a speckled white enamel camp mug with rising steam held in both hands."
+    },
+    {
+      "id": "char_turn4_edit",
+      "category": "Multi-Reference & Editing",
+      "title": "Starry Night Wide Pull-Back (Turn 4)",
+      "aspect_ratio": "3:4",
+      "target_size": "1K",
+      "type": "image_edit",
+      "sequence_group": "maya_4turn",
+      "depends_on": [
+        "char_turn3_edit"
+      ],
+      "prompt": "Keep the exact same woman (Maya) from the reference image\u2014preserving her face, freckles, round brass eyeglasses, burgundy knitted beanie, olive-green utility jacket, and speckled white enamel camp mug. Pull the camera back to a wider environmental portrait showing her seated on a snow-dusted pine log beside the crackling campfire, with a softly glowing burnt-orange two-person dome tent behind her under a clear starry night sky with a faint Milky Way above the snowy mountain peaks."
+    },
+    {
+      "id": "multi_ref_fusion",
+      "category": "Multi-Reference & Editing",
+      "title": "Multi-Reference Character + Object Fusion",
+      "aspect_ratio": "16:9",
+      "target_size": "1K",
+      "type": "multi_ref",
+      "depends_on": [
+        "char_turn1_base",
+        "photo_macro_watch"
+      ],
+      "prompt": "Using the first reference image for the woman (Maya, keeping her face, round brass glasses, curly dark hair, and olive utility jacket) and the second reference image for the exact brushed-titanium forest-green dial watch: create a candid lifestyle photograph of Maya seated at a sunlit wooden cafe table, lifting a ceramic espresso cup with her left hand so the watch is clearly visible on her wrist. Soft morning window light, shallow depth of field."
+    },
+    {
+      "id": "res_panoramic_21_9",
+      "category": "Resolution & Aspect Ratios",
+      "title": "Ultra-Wide 21:9 Panoramic Landscape",
+      "aspect_ratio": "21:9",
+      "target_size": "2K",
+      "type": "text_to_image",
+      "prompt": "Breathtaking ultra-wide 21:9 panoramic landscape photograph of the Italian Dolomites at golden hour. Jagged limestone peaks glow warm amber above a mirror-still emerald alpine lake. A single small weathered wooden boathouse sits on the far left shoreline; pine forests frame the right. Seamless continuous horizon with natural atmospheric perspective and zero repeating or tiled patterns."
+    },
+    {
+      "id": "res_4k_detail",
+      "category": "Resolution & Aspect Ratios",
+      "title": "4K Fine-Detail Botanical Library",
+      "aspect_ratio": "16:9",
+      "target_size": "4K",
+      "type": "text_to_image",
+      "prompt": "Architectural interior photograph of a grand Victorian botanical library in ultra-high resolution. Floor-to-ceiling mahogany bookshelves packed with thousands of leather-bound volumes with gold-foil spine lettering, rolling brass ladders, a central oak table covered in open botanical illustration folios, pressed fern specimens, a vintage brass microscope, and an antique globe. Warm sunbeams slant through tall arched leaded-glass windows illuminating floating dust motes."
+    }
+  ]
+}

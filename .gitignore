@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+results/images/
+results/strips/
+results/comparison.html
+results/nb3_exclusives/*.png
+results/nb3_exclusives/*.jpg
+results/thinking_minimal/images/
+results/thinking_high/images/
+results/nb3_thinking_minimal/images/
+results/nb3_thinking_high/images/
